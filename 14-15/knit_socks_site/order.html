@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Заказ носков</title>
+</head>
+
+<body>
+    <nav>
+        <ul style="list-style:none; display:flex; align-items:center; gap:15px; padding:0; margin:0;">
+            <li>
+                <a href="index.html">
+                    <img src="images/logo.jpg" alt="Главная" style="height:40px; vertical-align:middle;">
+                </a>
+            </li>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="order.html"><b>Заказ</b></a></li>
+            <li><a href="about.html">О нашем магазине</a></li>
+            <li><a href="about.html#materials" style="font-size:smaller;">Ткани</a></li>
+            <li><a href="https://initki.ru/gotovye-izdeliya/izdeliya-na-prodazhu-noski/" target="_blank">Внешний
+                    сайт</a></li>
+        </ul>
+    </nav>
+    <hr>
+
+    <h2>Оформление заказа</h2>
+
+    <form action="https://www.bing.com/search?" method="get" target="_blank">
+        <p>Для поисковика:
+            <input type="text" name="q" value="search">
+        </p>
+        <p>Имя: <input type="text" name="name" value="" required></p>
+        <p>Телефон: <input type="text" name="phone" value="" required></p>
+        <p>Электронная почта: <input type="text" name="email" value="" required></p>
+
+        <p>Выберите модель носков:<br>
+            <input type="radio" name="model_radio" value="socks1" checked> Модель 1
+            <input type="radio" name="model_radio" value="socks2"> Модель 2
+            <input type="radio" name="model_radio" value="socks3"> Модель 3
+            <input type="radio" name="model_radio" value="socks4"> Модель 4
+        </p>
+
+        <p>Дополнительно:<br>
+            <input type="checkbox" name="gift_wrap" value="yes" checked> Упаковка в подарок
+            <input type="checkbox" name="fast_delivery" value="yes"> Срочная доставка
+        </p>
+
+        <p>Количество пар: <input type="number" name="quantity" min="1" value="1"></p>
+        <p>Дата заказа: <input type="date" name="order_date" value="2025-10-01"></p>
+        <p>Пароль для подтверждения: <input type="password" name="password" value=""></p>
+
+        <input type="hidden" name="order_id" value="001">
+
+        <p>
+            <input type="reset" value="Очистить">
+            <input type="submit" value="Отправить">
+        </p>
+    </form>
+</body>
+
+</html>
